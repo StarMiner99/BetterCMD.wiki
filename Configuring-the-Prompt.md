@@ -40,9 +40,9 @@ Default Background Color is Black.
 ## Special Characters
 Some Characters are used for defining Colors or other things.
 
-To use Those in your Prompt prefix them with a `\`.
+To use Those in your Prompt prefix them with a `~`.
 
-To use `\` itself simply use `\\`.
+To use `~` itself simply use `~~`.
 
 ***
 
