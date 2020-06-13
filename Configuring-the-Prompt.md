@@ -56,6 +56,9 @@ Example:
 Result:
 
 **C:\Users\WinUser**
+
+***
+
 ### List of Special Variables
 
 |  Variable  | Name              | Description                              |
