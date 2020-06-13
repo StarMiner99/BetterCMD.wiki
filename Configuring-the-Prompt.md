@@ -1,0 +1,42 @@
+# Configuring the Prompt
+[Colors](#Colors)
+
+
+[Special Characters](#Special-Characters)
+## Colors
+Color Codes: [Colors](https://docs.microsoft.com/en-us/dotnet/api/system.consolecolor?view=netcore-3.1)
+### Foreground Colors
+Foreground Colors are defined using .NET 3.1 ConsoleColors prefixed by a #, followed by a Whitespace.
+
+example:
+
+`#0 Black#12 Red#10 Green`
+
+Result:
+
+**(Black)Black (Red)Red (Green)Green**
+
+Default Color is White.
+***
+
+### Background Colors
+Background Colors are defined using .NET 3.1 ConsoleColors prefixed by a *, followed by a Whitespace.
+
+example:
+
+`*0 Black Background*12 Red Background*10 Green Background`
+
+Result:
+
+**(Black bg)Black Background (Red bg)Red Background (Green bg)Green Background**
+
+
+
+Default Background Color is Black.
+***
+## Special Characters
+Some Characters are used for defining Colors or other things.
+
+To use Those in your Prompt prefix them with a `\`.
+
+To use `\` itself simply use `\\`.
