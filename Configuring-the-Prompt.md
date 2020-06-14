@@ -6,6 +6,16 @@
 
 
 [Special Variables](#Special-Variables)
+
+The Prompt is configured through the "CMDPrompt" Environment Variable.
+
+It Defaults to:
+
+`#14 BetterCMD #2 {user}@{hostname}-#13 {dirWin}#1 > `
+
+Result:
+
+`BetterCMD User@hostname-C:\Users\User> `
 ## Colors
 Color Codes: [Colors](https://docs.microsoft.com/en-us/dotnet/api/system.consolecolor?view=netcore-3.1)
 ### Foreground Colors
